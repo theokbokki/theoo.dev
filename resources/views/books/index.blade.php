@@ -9,7 +9,7 @@
         <ul class="books__list">
             @foreach($books as $book)
                 <li class="books__item">
-                    <a href="#" class="books__link">
+                    <a href="{{ route('books.show', ['book' => $book]) }}" class="books__link">
                         <span class="sro">{{ $book->title.' by '.$book->author }}</span>
                     </a>
                     <figure class="books__book">

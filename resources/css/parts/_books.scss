@@ -15,17 +15,32 @@
     &__title {
         width: 100%;
         max-width: rem(540);
-        margin: 0 auto rem(24);
+        margin: rem(16) auto rem(24);
+        padding: rem(0) rem(24);
         font-family: var(--font-junicode);
         font-size: rem(32);
         text-align: center;
         line-height: 110%;
     }
 
+    &__back {
+        display: inline-block;
+        padding: rem(0) rem(24);
+        font-family: var(--font-sans);
+        text-decoration: none;
+        color: rgba(var(--grey-32));
+
+        &:hover {
+            text-decoration: underline;
+            text-decoration-thickness: rem(1);
+        }
+    }
+
     &__intro {
         width: 100%;
         max-width: rem(540);
         margin: 0 auto;
+        padding: rem(0) rem(24);
         font-family: var(--font-junicode);
         font-size: rem(18);
         text-align: center;
@@ -125,6 +140,7 @@
         margin: 0 auto rem(80);
         padding: 0 rem(16);
         font-family: var(--font-junicode);
+        font-size: rem(18);
         text-wrap: pretty;
 
         h2 {

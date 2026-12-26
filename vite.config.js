@@ -26,28 +26,6 @@ export default defineConfig({
                         },
                     ],
                 }),
-                local("JunicodeVF", {
-                    alias: "junicode",
-                    variants: [
-                        {
-                            src: [
-                                "resources/fonts/junicode/JunicodeVF-Regular.woff2",
-                                "resources/fonts/junicode/JunicodeVF-Regular.woff",
-                                "resources/fonts/junicode/JunicodeVF-Regular.ttf",
-                            ],
-                            weight: 400,
-                        },
-                        {
-                            src: [
-                                "resources/fonts/junicode/JunicodeVF-Italic.woff2",
-                                "resources/fonts/junicode/JunicodeVF-Italic.woff",
-                                "resources/fonts/junicode/JunicodeVF-Italic.ttf",
-                            ],
-                            weight: 400,
-                            style: "italic",
-                        },
-                    ],
-                }),
                 local("MartianMono", {
                     alias: "martian-mono",
                     variants: [

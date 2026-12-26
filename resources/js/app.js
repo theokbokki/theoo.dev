@@ -1,5 +1,4 @@
 import Life from "./Life";
-import NoteBackdrop from "./NoteBackdrop";
 import NoteSmallCaps from "./NoteSmallCaps";
 import PageTheme from "./PageTheme";
 
@@ -11,10 +10,8 @@ class App {
     }
 
     notes() {
-        const backdrop = document.querySelector(".note-backdrop");
         const content = document.querySelector(".note__content");
 
-        if (backdrop) new NoteBackdrop(backdrop);
         if (content) new NoteSmallCaps(content);
     }
 

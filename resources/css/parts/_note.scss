@@ -1,5 +1,10 @@
 @use "../utils" as *;
 
+:root:has(.note) {
+    font-size: 1.25rem;
+    font-family: var(--font-serif);
+}
+
 .note {
     margin-bottom: rem(80);
 
@@ -17,9 +22,8 @@
         max-width: rem(672);
         margin: 0 auto;
         padding: 0 rem(16);
-        font-family: var(--font-junicode);
-        font-size: rem(32);
-        line-height: 130%;
+        font-size: rem(24);
+        line-height: 1.3;
         text-wrap: pretty;
         color: rgb(var(--grey-24));
     }
@@ -45,10 +49,8 @@
         max-width: rem(672);
         margin: rem(8) auto 0;
         padding: 0 rem(16);
-        font-family: var(--font-junicode);
         font-style: italic;
-        font-size: rem(20);
-        line-height: 150%;
+        line-height: 1.5;
         text-wrap: pretty;
         text-align: justify;
         color: rgb(var(--grey-32));
@@ -73,7 +75,7 @@
 
     &__smallcaps {
         font-variant-caps: small-caps;
-        font-size: rem(24);
+        font-size: rem(20);
     }
 
     &__content {
@@ -81,9 +83,7 @@
         max-width: rem(672);
         margin: 0 auto;
         padding: 0 rem(16);
-        font-family: var(--font-junicode);
-        font-size: rem(20);
-        line-height: 150%;
+        line-height: 1.75;
         text-wrap: pretty;
         color: rgb(var(--grey-32));
 
@@ -103,12 +103,9 @@
         p {
             margin-top: rem(20);
             hyphens: auto;
-            text-indent: 2ch each-line;
         }
 
         & > p:first-child {
-            text-indent: rem(0);
-
             &:first-letter {
                 font-size: rem(32);
             }
@@ -116,11 +113,11 @@
 
         a {
             position: relative;
-            color: rgb(var(--grey-32));
+            color: hsl(230, 100%, 35%);
             text-decoration-skip-ink: none;
             text-decoration-thickness: rem(8);
             text-underline-offset: rem(-4);
-            text-decoration-color: #FFDB66;
+            text-decoration-color: hsl(230, 100%, 94%);
             transition: text-underline-offset 100ms ease-out, text-decoration-thickness 100ms ease-out;
             overflow-wrap: break-word;
 
@@ -148,36 +145,21 @@
             margin: 1rem 0 0;
         }
 
+        ul {
+          list-style-type: circle;
+        }
+
+        ol {
+          list-style-type: numeric;
+        }
+
         li {
             position: relative;
-            margin-left: 3ch;
-            list-style-type: "";
+            margin-left: 2rem;
 
             + li {
                 margin-top: 0.5rem;
             }
-        }
-
-        li:before {
-            position: absolute;
-        }
-
-        ul li::before {
-            content: "• ";
-            left: -2ch;
-        }
-
-        ol {
-            counter-reset: count;
-        }
-
-        ol li {
-            counter-increment: count;
-        }
-
-        ol li::before {
-            content: counter(count) ". ";
-            left: -2.5ch;
         }
 
         img {
@@ -204,7 +186,7 @@
 
         code {
             font-family: Menlo, Courier, monospace;
-            font-size: rem(16);
+            font-size: rem(14);
         }
 
         hr {

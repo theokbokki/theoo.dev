@@ -11,5 +11,4 @@
     <main class="note__content">
         {!! str($note->content)->markdown()->sanitizeHtml() !!}
     </main>
-    <x-note-backdrop/>
 </x-layout>
